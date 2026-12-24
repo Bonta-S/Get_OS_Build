@@ -1,0 +1,16 @@
+# Generated reports
+*_Device_OS_Versions.csv
+*.csv
+
+# Serial lists with real device serials — never commit these
+serials*.txt
+*.txt
+
+# PowerShell artifacts
+*.ps1xml
+*.psc1
+
+# OS junk
+Thumbs.db
+desktop.ini
+.DS_Store
